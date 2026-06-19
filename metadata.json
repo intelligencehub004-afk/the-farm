@@ -1,0 +1,6 @@
+{
+  "name": "The Farm",
+  "description": "A 3D farming simulation game where you manage a farm, grow crops, and earn coins.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
